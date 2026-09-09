@@ -1,0 +1,15 @@
+{
+  "name": "selfoss-ai-connect",
+  "version": "1.0.0",
+  "description": "Servio AI Connect sidecar for Selfoss — self-hosted RSS reader & feed aggregator over the Selfoss JSON API.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["servio", "ai-connect", "selfoss", "rss", "feeds", "aggregator", "mcp"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
+}
