@@ -1,15 +1,32 @@
 {
   "name": "selfoss-ai-connect",
-  "version": "1.0.0",
-  "description": "Servio AI Connect sidecar for Selfoss — self-hosted RSS reader & feed aggregator over the Selfoss JSON API.",
+  "version": "2.0.0",
+  "description": "Selfoss AI Connect - Goldnat Servio sidecar for Selfoss (RSS reader): read-only tools over its JSON API (items, sources, tags). Link / text redaction, hide-lists for tags, sources and domains. OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
   },
-  "keywords": ["servio", "ai-connect", "selfoss", "rss", "feeds", "aggregator", "mcp"],
+  "keywords": [
+    "servio",
+    "ai-connect",
+    "selfoss",
+    "rss",
+    "feeds",
+    "aggregator",
+    "mcp"
+  ],
   "license": "MIT",
   "dependencies": {
     "express": "^4.19.2",
     "node-fetch": "^2.7.0"
+  },
+  "author": "Gold Technology",
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chgold/selfoss-ai-connect.git"
   }
 }
